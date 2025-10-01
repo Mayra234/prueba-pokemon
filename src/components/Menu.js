@@ -3,10 +3,7 @@ import { useState } from "react";
 import "./index.css"
 
 export const Menu = ({types, onSelectType })=>{
-     const [isOpen, setIsOpen] = useState(false);
-  const toggleMenu = () => {
-    setIsOpen(!isOpen);
-  };
+  
     return(
         <nav className="dropdwon">
             <button className="dropdwon-button" >
