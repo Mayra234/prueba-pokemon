@@ -7,7 +7,7 @@ export const Menu = ({types, onSelectType })=>{
     return(
         <nav className="dropdwon">
             <button className="dropdwon-button" >
-               Pokemons
+              Pokemon
             </button>
             <div className="dropdwon-menu">
                 {types.map((type) => (

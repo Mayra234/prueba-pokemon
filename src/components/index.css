@@ -1,3 +1,5 @@
+/* Estilos de menu */
+
 .dropdwon{
     display: inline-block;
     position: relative;
@@ -41,4 +43,27 @@ cursor: pointer;
    background-color: rgb(64, 185, 64);
    font-size: 16px;
    border-radius: 10px;
+}
+
+/* Estilos de LayoutWrapper */
+
+.content{
+    margin-top: 5vh;
+    
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Estilos de la tabla */
+
+.table{
+    border: 1px solid green;
+}
+
+.head-table{
+    border: 1px solid green;
 }
